@@ -1,0 +1,29 @@
+# Cloned repositories
+lpac/
+pysim/
+
+# Build directories
+build/
+v-euicc/build/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Compiled Object files
+*.o
+*.obj
+*.d
+
+# Executables
+*.exe
+*.out
+v-euicc-daemon
+
+# Editor directories
+.vscode/
+.idea/
+

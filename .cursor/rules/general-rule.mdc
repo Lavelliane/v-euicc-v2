@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+
+When a new process is being created or revised. Do not generate new markdown or text files for documentation. Just reuse ONE (1) markdown file.
+
